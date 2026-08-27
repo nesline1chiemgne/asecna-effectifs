@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="500" fill="white"/>
+
+  <!-- Product Backlog -->
+  <g>
+    <rect x="20" y="200" width="140" height="100" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="90" y="240" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Product</text>
+    <text x="90" y="260" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Backlog</text>
+    <text x="90" y="280" text-anchor="middle" font-size="11" fill="#475569">Liste fonctionnalites</text>
+  </g>
+
+  <!-- Sprint Planning -->
+  <g>
+    <rect x="220" y="100" width="140" height="80" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+    <text x="290" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Sprint Planning</text>
+    <text x="290" y="155" text-anchor="middle" font-size="11" fill="#475569">Selection des items</text>
+  </g>
+
+  <!-- Sprint Backlog -->
+  <g>
+    <rect x="400" y="100" width="140" height="80" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+    <text x="470" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Sprint Backlog</text>
+    <text x="470" y="155" text-anchor="middle" font-size="11" fill="#475569">Items selectionnes</text>
+  </g>
+
+  <!-- Sprint (1 semaine) - central circle -->
+  <g>
+    <circle cx="470" cy="280" r="80" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+    <text x="470" y="265" text-anchor="middle" font-size="16" font-weight="bold" fill="#92400E">Sprint</text>
+    <text x="470" y="285" text-anchor="middle" font-size="13" fill="#92400E">1 semaine</text>
+    <text x="470" y="305" text-anchor="middle" font-size="11" fill="#92400E">Daily Scrum</text>
+  </g>
+
+  <!-- Sprint Review -->
+  <g>
+    <rect x="580" y="220" width="180" height="60" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <text x="670" y="245" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Sprint Review</text>
+    <text x="670" y="265" text-anchor="middle" font-size="11" fill="#475569">Demo incrément</text>
+  </g>
+
+  <!-- Sprint Retrospective -->
+  <g>
+    <rect x="580" y="300" width="180" height="60" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <text x="670" y="325" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Sprint Retrospective</text>
+    <text x="670" y="345" text-anchor="middle" font-size="11" fill="#475569">Amelioration continue</text>
+  </g>
+
+  <!-- Increment -->
+  <g>
+    <rect x="280" y="400" width="160" height="60" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+    <text x="360" y="425" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E293B">Incrément</text>
+    <text x="360" y="445" text-anchor="middle" font-size="11" fill="#475569">Livrable testable</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M 160 240 Q 200 200 220 140" stroke="#2563EB" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <line x1="360" y1="140" x2="400" y2="140" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 470 180 Q 470 200 470 200" stroke="#D97706" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 550 280 Q 570 250 580 250" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 670 280 Q 670 300 670 300" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 580 340 Q 500 380 440 410" stroke="#DB2777" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 280 430 Q 150 400 90 310" stroke="#4F46E5" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E293B">Cycle de vie SCRUM</text>
+  <text x="400" y="62" text-anchor="middle" font-size="12" fill="#64748B">Méthodologie agile itérative</text>
+
+  <!-- Daily Scrum bubble -->
+  <circle cx="470" cy="280" r="12" fill="#92400E"/>
+  <text x="470" y="285" text-anchor="middle" font-size="12" fill="white">D</text>
+</svg>

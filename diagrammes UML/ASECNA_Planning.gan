@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Progiciel ASECNA - Planning de realisation" company="ASECNA Cameroun - CNS Douala" webLink="" view-date="2026-05-25" view-index="0" gantt-divider-location="441" resource-divider-location="300" version="3.3.3316" locale="fr_FR">
+    <description><![CDATA[Planning de developpement du progiciel intelligent de gestion d'effectifs et de planification pour un chef d'unite ASECNA.
+Stage : 1er juin - 3 aout 2026 (9 semaines / 5 sprints).
+Auteur : CHIEMGNE Ange Nesline - Licence Genie Logiciel KEYCE Informatique.]]></description>
+    <view zooming-state="default:5" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="256" order="0"/>
+        <field id="tpd4" name="Date de début" width="87" order="1"/>
+        <field id="tpd5" name="Date de fin" width="82" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="148" order="0"/>
+        <field id="1" name="Rôle par défaut" width="148" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="43023d6d12c745abbf81f4d5c455bf26" name="Debut du stage ASECNA" color="#000000" meeting="true" start="2026-06-01" duration="0" complete="100" expand="true"/>
+        <task id="1" uid="f18f7f5521944dada717da531452e38c" name="SPRINT 1 - Analyse et conception (2 semaines)" color="#333333" meeting="false" start="2026-06-01" duration="10" complete="100" expand="true">
+            <task id="11" uid="eb956296b04145eda2eda42f9d636936" name="Etude de l'existant et cadrage" color="#666666" meeting="false" start="2026-06-01" duration="3" complete="100" expand="false"/>
+            <task id="12" uid="ede85e88a59e40ef86fb50b5a00936b9" name="Redaction du cahier des charges" color="#666666" meeting="false" start="2026-06-04" duration="3" complete="100" expand="false"/>
+            <task id="13" uid="8bcefa78456b46539421e0d0d431231e" name="Diagrammes UML (cas, classes, sequences)" color="#666666" meeting="false" start="2026-06-09" duration="4" complete="100" expand="false"/>
+            <task id="14" uid="848fb779f2df444cbd862084fd7deeca" name="Choix des technologies (Django/React/Flutter)" color="#666666" meeting="false" start="2026-06-11" duration="2" complete="100" expand="false"/>
+        </task>
+        <task id="2" uid="7e811a535cf04a74b0b1e2179364d434" name="SPRINT 2 - Backend Django + Base de donnees (2 semaines)" color="#333333" meeting="false" start="2026-06-15" duration="10" complete="100" expand="true">
+            <task id="21" uid="7aa831f6edd94b7d89f6dd9f0d5c9fae" name="Modelisation ORM Django (Employe, Conge, Mission...)" color="#666666" meeting="false" start="2026-06-15" duration="3" complete="100" expand="false"/>
+            <task id="22" uid="1f327f1e97a5438287d43316bc03ff61" name="Migrations MySQL et jeu de donnees de test" color="#666666" meeting="false" start="2026-06-18" duration="2" complete="100" expand="false"/>
+            <task id="23" uid="ec711a28cbdc4963882f8abd38dc9497" name="API REST + authentification JWT" color="#666666" meeting="false" start="2026-06-22" duration="3" complete="100" expand="false"/>
+            <task id="24" uid="a7410885211b447fbe01fa7b713d3180" name="Regles metier (anti-chevauchement, soldes)" color="#666666" meeting="false" start="2026-06-25" duration="2" complete="100" expand="false"/>
+        </task>
+        <task id="3" uid="96dbe833abc4439ba13dee4d190c66a6" name="SPRINT 3 - Frontend web React + Tailwind (2 semaines)" color="#333333" meeting="false" start="2026-06-29" duration="10" complete="100" expand="true">
+            <task id="31" uid="b05e21463c1d40e9a3f291e5070ca1e5" name="Setup React + Vite + Router + Axios" color="#666666" meeting="false" start="2026-06-29" duration="2" complete="100" expand="false"/>
+            <task id="32" uid="bc406d30c99d41e28ecaa931b2b23e87" name="Pages Login, Dashboard, Effectifs" color="#666666" meeting="false" start="2026-07-01" duration="3" complete="100" expand="false"/>
+            <task id="33" uid="3d0161f7d60b435baa27364bcebc36c2" name="Modules Conges, Missions, Competences" color="#666666" meeting="false" start="2026-07-06" duration="3" complete="100" expand="false"/>
+            <task id="34" uid="6bc2f91d2dfd487b89865e4d2d5ba6ad" name="Coulissement + Notifications + Chatbot" color="#666666" meeting="false" start="2026-07-09" duration="2" complete="100" expand="false"/>
+        </task>
+        <task id="4" uid="66b55e35e3ea48e0a359ba12acf64654" name="SPRINT 4 - Mobile Flutter + IA + Analytics (2 semaines)" color="#333333" meeting="false" start="2026-07-13" duration="9" complete="100" expand="true">
+            <task id="41" uid="83f22d66888245b281d3cef02e03fa73" name="Application mobile Flutter (agent)" color="#666666" meeting="false" start="2026-07-13" duration="4" complete="100" expand="false"/>
+            <task id="42" uid="bbb8674670d446b0bb967c5a74058fc8" name="Integration Groq API pour le chatbot IA" color="#666666" meeting="false" start="2026-07-17" duration="2" complete="100" expand="false"/>
+            <task id="43" uid="8486b8295e194498bf9f3ab33f8dfe70" name="Detection auto de conflits + coulissement" color="#666666" meeting="false" start="2026-07-20" duration="2" complete="100" expand="false"/>
+            <task id="44" uid="c31b69bc5321469ab6239e5b9e6082a8" name="Module heures de travail + graphes analytics" color="#666666" meeting="false" start="2026-07-22" duration="2" complete="100" expand="false"/>
+        </task>
+        <task id="5" uid="1b25819701a84d7995a46f2422ffc4f0" name="SPRINT 5 - Tests, documentation, soutenance (1 semaine)" color="#333333" meeting="false" start="2026-07-27" duration="6" complete="100" expand="true">
+            <task id="51" uid="ff5b75b0621e49d2a74894523794e3fd" name="Tests unitaires et tests d'integration" color="#666666" meeting="false" start="2026-07-27" duration="2" complete="100" expand="false"/>
+            <task id="52" uid="082fcd0942a24e1fac04b43747c344a9" name="Redaction du rapport de soutenance" color="#666666" meeting="false" start="2026-07-27" duration="4" complete="100" expand="false"/>
+            <task id="53" uid="e643a316005042a696c01ebb616fa3e2" name="Preparation presentation PowerPoint" color="#666666" meeting="false" start="2026-07-30" duration="2" complete="100" expand="false"/>
+            <task id="54" uid="41ce389999f34b7e879fd44969fe4648" name="Repetition et deploiement final" color="#666666" meeting="false" start="2026-07-31" duration="2" complete="100" expand="false"/>
+        </task>
+        <task id="99" uid="d7568997bc1f4749a09bf11d984c5ddd" name="Fin du stage - Livraison finale" color="#000000" meeting="true" start="2026-08-03" duration="0" complete="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="CHIEMGNE Ange Nesline" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Encadreur ASECNA" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Encadreur KEYCE" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="1" resource-id="1" function="Default:0" responsible="false" load="20.0"/>
+        <allocation task-id="5" resource-id="2" function="Default:0" responsible="false" load="30.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Progiciel ASECNA - Planning simplifie" company="ASECNA Cameroun - CNS Douala" webLink="" view-date="2026-05-25" view-index="0" gantt-divider-location="380" resource-divider-location="300" version="3.3.3316" locale="fr_FR">
+    <description><![CDATA[Planning macro du developpement du progiciel ASECNA.
+Stage : 1er juin - 3 aout 2026 (9 semaines / 5 sprints).
+Vue synthetique : 5 sprints principaux + jalons cles.
+Auteur : CHIEMGNE Ange Nesline - Licence Genie Logiciel KEYCE Informatique.]]></description>
+    <view zooming-state="default:5" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="220" order="0"/>
+        <field id="tpd4" name="Debut" width="80" order="1"/>
+        <field id="tpd5" name="Fin" width="80" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="150" order="0"/>
+        <field id="1" name="Role" width="150" order="1"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+
+        <task id="0" name="Debut du stage" color="#000000" meeting="true" start="2026-06-01" duration="0" complete="100" expand="true"/>
+
+        <task id="1" name="Sprint 1 : Analyse et conception" color="#2E5A88" meeting="false" start="2026-06-01" duration="10" complete="100" expand="false"/>
+
+        <task id="2" name="Sprint 2 : Backend Django + Base de donnees" color="#2E5A88" meeting="false" start="2026-06-15" duration="10" complete="100" expand="false"/>
+
+        <task id="3" name="Sprint 3 : Frontend web React" color="#2E5A88" meeting="false" start="2026-06-29" duration="10" complete="100" expand="false"/>
+
+        <task id="4" name="Sprint 4 : Mobile Flutter + IA + Analytics" color="#2E5A88" meeting="false" start="2026-07-13" duration="9" complete="100" expand="false"/>
+
+        <task id="5" name="Sprint 5 : Tests, documentation, soutenance" color="#2E5A88" meeting="false" start="2026-07-27" duration="6" complete="100" expand="false"/>
+
+        <task id="99" name="Livraison finale" color="#000000" meeting="true" start="2026-08-03" duration="0" complete="0" expand="true"/>
+    </tasks>
+
+    <resources>
+        <resource id="0" name="CHIEMGNE Ange Nesline" function="Default:1" contacts="" phone=""/>
+    </resources>
+
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+    </allocations>
+
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
