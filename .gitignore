@@ -1,0 +1,33 @@
+﻿code/venv/
+code/backend/venv/
+__pycache__/
+*.pyc
+*.sqlite3
+node_modules/
+code/frontend/node_modules/
+code/frontend/dist/
+code/frontend/.vite/
+code/mobile/build/
+code/mobile/build_*/
+code/mobile/.dart_tool/
+code/mobile/.dart_tool_*/
+code/mobile/*.iml
+code/mobile/.flutter-plugins*
+*.bak_*
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+
+# Dossiers de reference / templates externes (non essentiels)
+adminlte_ref/
+logos_extracted/
+photo avion/
+section_bgs/
+rapport encadreur/
+diagrammes UML/backup_couleur/

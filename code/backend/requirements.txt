@@ -1,0 +1,37 @@
+# Django et REST (essentiel)
+Django==5.0.6
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+django-filter==24.2
+
+# Base de donnees MySQL
+# mysqlclient==2.2.4   # difficile a installer sur Windows Python 3.13
+# Alternative pure Python (utilisee par defaut) :
+PyMySQL==1.1.0
+cryptography==49.0.0    # requis pour MySQL 8 auth caching_sha2_password
+
+# Variables d'environnement
+python-decouple==3.8
+
+# Documentation API
+drf-spectacular==0.27.2
+
+# Securite des mots de passe (Argon2)
+argon2-cffi==23.1.0
+
+# Chatbot (Groq + Llama 3 via API OpenAI-compatible)
+openai==1.30.1
+httpx==0.27.0
+
+# Tests
+pytest-django==4.8.0
+factory-boy==3.3.0
+faker==25.0.1
+
+# Optionnel (a installer plus tard si besoin) :
+# redis==5.0.4              # cache + Celery broker
+# celery==5.4.0             # taches asynchrones
+# django-celery-beat==2.6.0 # scheduling
+# django-anymail==10.3      # email avance
+# firebase-admin==6.5.0     # notifications push (gros telechargement)

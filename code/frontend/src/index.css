@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 14px;
+  }
+
+  body {
+    background-color: #F6F9FC;
+    color: #212529;
+    margin: 0;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html.dark body {
+    background-color: #212529;
+    color: #E9ECEF;
+  }
+
+  /* Scrollbar sobre style admin */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F1F5F9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+  }
+
+  html.dark ::-webkit-scrollbar-track {
+    background: #191C20;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: #3B4048;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: #4B5058;
+  }
+
+  /* Selection */
+  ::selection {
+    background: #1976D2;
+    color: #FFFFFF;
+  }
+}
+
+/* Smooth transitions globales */
+a, button, input, select, textarea {
+  transition-property: color, background-color, border-color, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: ease-in-out;
+}
+
+/* Focus visible sobre */
+*:focus-visible {
+  outline: 2px solid #1976D2;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fadeIn   { animation: fadeIn 0.2s ease both; }
+.animate-slideIn  { animation: slideInLeft 0.2s ease both; }
+
+/* Page transition */
+main > div {
+  animation: fadeIn 0.2s ease both;
+}
+
+/* Table style AdminLTE */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
